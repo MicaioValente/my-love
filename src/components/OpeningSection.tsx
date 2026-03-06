@@ -97,7 +97,7 @@ export default function OpeningSection({ onStart }: OpeningSectionProps) {
                                     fontFamily: "'Cormorant Garamond', serif",
                                 }}
                             >
-                                Começar nossa história ❤️
+                                Começar nossa história 💙
                             </motion.button>
                         )}
                     </AnimatePresence>

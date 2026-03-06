@@ -9,7 +9,7 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-    title: "Nossa História ❤️",
+    title: "Nossa História 💙",
     description: "3 meses de amor, memórias e felicidade",
 };
 
