@@ -77,15 +77,15 @@ export default function LetterSection() {
 
                     <div className="relative bg-neutral-900/80 backdrop-blur-sm border border-white/10 rounded-3xl p-8 md:p-12">
                         {/* Decorative elements */}
-                        <div className="absolute top-4 left-4 text-rose-400/20 text-6xl">
+                        <div className="absolute top-4 left-4 text-blue-400/20 text-6xl">
                             ❤
                         </div>
-                        <div className="absolute bottom-4 right-4 text-rose-400/20 text-4xl">
+                        <div className="absolute bottom-4 right-4 text-blue-400/20 text-4xl">
                             ✦
                         </div>
 
                         <h2
-                            className="text-2xl md:text-3xl text-rose-300/80 text-center mb-8 font-light"
+                            className="text-2xl md:text-3xl text-blue-300/80 text-center mb-8 font-light"
                             style={{
                                 fontFamily: "'Cormorant Garamond', serif",
                             }}
@@ -103,7 +103,7 @@ export default function LetterSection() {
                                 {displayedText}
                                 {displayedText.length <
                                     letterContent.length && (
-                                    <span className="animate-pulse text-rose-400">
+                                    <span className="animate-pulse text-blue-400">
                                         |
                                     </span>
                                 )}
@@ -119,7 +119,7 @@ export default function LetterSection() {
                                 className="mt-8 text-right"
                             >
                                 <p
-                                    className="text-rose-300/60 text-lg italic"
+                                    className="text-blue-300/60 text-lg italic"
                                     style={{
                                         fontFamily:
                                             "'Cormorant Garamond', serif",
@@ -128,7 +128,7 @@ export default function LetterSection() {
                                     Com amor,
                                 </p>
                                 <p
-                                    className="text-rose-300/60 text-lg italic"
+                                    className="text-blue-300/60 text-lg italic"
                                     style={{
                                         fontFamily:
                                             "'Cormorant Garamond', serif",

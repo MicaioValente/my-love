@@ -15,7 +15,7 @@ export default function TimelineSection() {
                 className="max-w-4xl mx-auto"
             >
                 <h2
-                    className="text-3xl md:text-4xl text-rose-300/80 text-center mb-16 font-light"
+                    className="text-3xl md:text-4xl text-blue-300/80 text-center mb-16 font-light"
                     style={{ fontFamily: "'Cormorant Garamond', serif" }}
                 >
                     3 Meses, Vários Mundos
@@ -23,7 +23,7 @@ export default function TimelineSection() {
 
                 <div className="relative">
                     {/* Linha central */}
-                    <div className="absolute left-1/2 transform -translate-x-1/2 w-px h-full bg-gradient-to-b from-rose-500/50 via-rose-400/30 to-transparent hidden md:block" />
+                    <div className="absolute left-1/2 transform -translate-x-1/2 w-px h-full bg-gradient-to-b from-blue-500/50 via-blue-400/30 to-transparent hidden md:block" />
 
                     {siteConfig.timelineMoments.map((moment, index) => (
                         <motion.div
@@ -41,18 +41,18 @@ export default function TimelineSection() {
                         >
                             {/* Ponto na timeline */}
                             <motion.div
-                                className="hidden md:block absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-rose-500 rounded-full z-10"
+                                className="hidden md:block absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-blue-500 rounded-full z-10"
                                 whileInView={{ scale: [0, 1.2, 1] }}
                                 transition={{
                                     duration: 0.5,
                                     delay: index * 0.1,
                                 }}
                             >
-                                <div className="absolute inset-0 bg-rose-400 rounded-full animate-ping opacity-30" />
+                                <div className="absolute inset-0 bg-blue-400 rounded-full animate-ping opacity-30" />
                             </motion.div>
 
                             <div
-                                className={`bg-neutral-900/50 backdrop-blur-sm rounded-2xl p-6 border border-white/5 hover:border-rose-500/20 transition-colors duration-300 ${
+                                className={`bg-neutral-900/50 backdrop-blur-sm rounded-2xl p-6 border border-white/5 hover:border-blue-500/20 transition-colors duration-300 ${
                                     index % 2 === 0 ? "md:mr-8" : "md:ml-8"
                                 }`}
                             >
@@ -73,7 +73,7 @@ export default function TimelineSection() {
                                 </div>
 
                                 <h3
-                                    className="text-xl md:text-2xl text-rose-300 mb-3 font-light"
+                                    className="text-xl md:text-2xl text-blue-300 mb-3 font-light"
                                     style={{
                                         fontFamily:
                                             "'Cormorant Garamond', serif",

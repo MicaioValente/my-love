@@ -89,8 +89,8 @@ export default function FinalSection() {
                                     animate={{ opacity: 1, scale: 1 }}
                                     exit={{ opacity: 0, scale: 0.9 }}
                                     onClick={() => setShowFinalMessage(true)}
-                                    className="mt-12 px-8 py-4 bg-transparent border border-rose-400/50 text-rose-300 rounded-full 
-                           hover:bg-rose-500/10 hover:border-rose-400 transition-all duration-300
+                                    className="mt-12 px-8 py-4 bg-transparent border border-blue-400/50 text-blue-300 rounded-full 
+                           hover:bg-blue-500/10 hover:border-blue-400 transition-all duration-300
                            text-lg font-light tracking-wide"
                                     style={{
                                         fontFamily:
@@ -114,7 +114,7 @@ export default function FinalSection() {
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 1, delay: 0.5 }}
-                            className="text-rose-300 text-2xl md:text-4xl font-light mb-6"
+                            className="text-blue-300 text-2xl md:text-4xl font-light mb-6"
                             style={{
                                 fontFamily: "'Cormorant Garamond', serif",
                             }}
@@ -151,7 +151,7 @@ export default function FinalSection() {
                 hearts.map((heart) => (
                     <motion.div
                         key={heart.id}
-                        className="absolute text-rose-500/40 text-2xl pointer-events-none"
+                        className="absolute text-blue-500/40 text-2xl pointer-events-none"
                         initial={{
                             bottom: -50,
                             left: `${heart.x}%`,
@@ -173,7 +173,7 @@ export default function FinalSection() {
             {/* Glow effect */}
             {showFinalMessage && (
                 <div className="absolute inset-0 pointer-events-none">
-                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-rose-500/10 rounded-full blur-3xl" />
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl" />
                 </div>
             )}
         </section>

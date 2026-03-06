@@ -90,8 +90,8 @@ export default function OpeningSection({ onStart }: OpeningSectionProps) {
                                 exit={{ opacity: 0, scale: 0.9 }}
                                 transition={{ duration: 0.5 }}
                                 onClick={handleStart}
-                                className="mt-12 px-8 py-4 bg-transparent border border-rose-400/50 text-rose-300 rounded-full 
-                         hover:bg-rose-500/10 hover:border-rose-400 transition-all duration-300
+                                className="mt-12 px-8 py-4 bg-transparent border border-blue-400/50 text-blue-300 rounded-full 
+                         hover:bg-blue-500/10 hover:border-blue-400 transition-all duration-300
                          text-lg font-light tracking-wide"
                                 style={{
                                     fontFamily: "'Cormorant Garamond', serif",
@@ -107,7 +107,7 @@ export default function OpeningSection({ onStart }: OpeningSectionProps) {
                         {HEART_POSITIONS.map((heart, i) => (
                             <motion.div
                                 key={i}
-                                className="absolute text-rose-500/20 text-2xl"
+                                className="absolute text-blue-500/20 text-2xl"
                                 initial={{
                                     x: heart.initialX,
                                     y: 1000,

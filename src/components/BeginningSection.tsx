@@ -36,7 +36,7 @@ export default function BeginningSection() {
                 className="max-w-3xl text-center mb-16"
             >
                 <h2
-                    className="text-3xl md:text-4xl text-rose-300/80 mb-8 font-light"
+                    className="text-3xl md:text-4xl text-blue-300/80 mb-8 font-light"
                     style={{ fontFamily: "'Cormorant Garamond', serif" }}
                 >
                     O Começo de Tudo
@@ -56,7 +56,7 @@ export default function BeginningSection() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 1.5, delay: 0.5 }}
                 viewport={{ once: true }}
-                className="relative w-full max-w-lg aspect-[4/3] rounded-lg overflow-hidden shadow-2xl shadow-rose-500/10"
+                className="relative w-full max-w-lg aspect-[4/3] rounded-lg overflow-hidden shadow-2xl shadow-blue-500/10"
             >
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent z-10" />
                 <motion.div

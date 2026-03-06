@@ -43,7 +43,7 @@ export default function GallerySection() {
                 className="max-w-6xl mx-auto"
             >
                 <h2
-                    className="text-3xl md:text-4xl text-rose-300/80 text-center mb-8 font-light"
+                    className="text-3xl md:text-4xl text-blue-300/80 text-center mb-8 font-light"
                     style={{ fontFamily: "'Cormorant Garamond', serif" }}
                 >
                     Memórias em Construção

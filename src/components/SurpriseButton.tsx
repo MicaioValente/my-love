@@ -34,7 +34,7 @@ export default function SurpriseButton() {
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ delay: 0.3 }}
-                            className="text-rose-300 text-xl md:text-2xl font-light"
+                            className="text-blue-300 text-xl md:text-2xl font-light"
                             style={{
                                 fontFamily: "'Cormorant Garamond', serif",
                             }}
@@ -46,7 +46,7 @@ export default function SurpriseButton() {
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
                             transition={{ delay: 1 }}
-                            className="mt-4 text-rose-400/60 text-3xl"
+                            className="mt-4 text-blue-400/60 text-3xl"
                         >
                             ❤️
                         </motion.div>

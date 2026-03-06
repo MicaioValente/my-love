@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef } from "react";
 import OpeningSection from "@/components/OpeningSection";
 import BeginningSection from "@/components/BeginningSection";
 import TimelineSection from "@/components/TimelineSection";
@@ -12,13 +12,17 @@ import FutureCapsuleSection from "@/components/FutureCapsuleSection";
 import FinalSection from "@/components/FinalSection";
 import SurpriseButton from "@/components/SurpriseButton";
 import MusicPlayer from "@/components/MusicPlayer";
+import type { MusicPlayerHandle } from "@/components/MusicPlayer";
 
 export default function Home() {
     const [hasStarted, setHasStarted] = useState(false);
     const [showContent, setShowContent] = useState(false);
+    const musicRef = useRef<MusicPlayerHandle>(null);
 
     const handleStart = () => {
         setHasStarted(true);
+        // Play music immediately from user click (bypasses browser autoplay block)
+        musicRef.current?.play();
         setTimeout(() => setShowContent(true), 500);
     };
 
@@ -27,12 +31,12 @@ export default function Home() {
             {/* Opening cinematic */}
             {!hasStarted && <OpeningSection onStart={handleStart} />}
 
+            {/* Music player - preloads audio, plays instantly on click */}
+            <MusicPlayer ref={musicRef} visible={showContent} />
+
             {/* Main content */}
             {showContent && (
                 <>
-                    {/* Music player - starts automatically when story begins */}
-                    <MusicPlayer autoPlay />
-
                     {/* Section 1 - O Começo de Tudo */}
                     <BeginningSection />
 

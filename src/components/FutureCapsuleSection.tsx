@@ -24,7 +24,7 @@ export default function FutureCapsuleSection() {
                 </motion.div>
 
                 <h2
-                    className="text-3xl md:text-4xl text-rose-300/80 mb-4 font-light"
+                    className="text-3xl md:text-4xl text-blue-300/80 mb-4 font-light"
                     style={{ fontFamily: "'Cormorant Garamond', serif" }}
                 >
                     Cápsula do Futuro
@@ -48,8 +48,8 @@ export default function FutureCapsuleSection() {
                             whileHover={{ x: 10 }}
                             className="relative group"
                         >
-                            <div className="flex items-center gap-4 bg-neutral-900/50 backdrop-blur-sm border border-white/5 hover:border-rose-500/20 rounded-xl p-6 transition-all duration-300">
-                                <div className="w-3 h-3 rounded-full bg-rose-500/50 group-hover:bg-rose-400 transition-colors flex-shrink-0" />
+                            <div className="flex items-center gap-4 bg-neutral-900/50 backdrop-blur-sm border border-white/5 hover:border-blue-500/20 rounded-xl p-6 transition-all duration-300">
+                                <div className="w-3 h-3 rounded-full bg-blue-500/50 group-hover:bg-blue-400 transition-colors flex-shrink-0" />
                                 <p
                                     className="text-white/70 text-lg font-light text-left"
                                     style={{

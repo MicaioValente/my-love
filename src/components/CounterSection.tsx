@@ -97,7 +97,7 @@ export default function CounterSection() {
                 {[...Array(8)].map((_, i) => (
                     <motion.div
                         key={i}
-                        className="absolute text-rose-500/10 text-6xl"
+                        className="absolute text-blue-500/10 text-6xl"
                         style={{
                             left: `${10 + i * 12}%`,
                             top: `${20 + (i % 3) * 30}%`,
@@ -129,7 +129,7 @@ export default function CounterSection() {
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8 }}
                     viewport={{ once: true }}
-                    className="text-rose-400 text-2xl mb-8"
+                    className="text-blue-400 text-2xl mb-8"
                 >
                     ❤️
                 </motion.p>
@@ -152,14 +152,14 @@ export default function CounterSection() {
                             className="flex flex-col items-center"
                         >
                             <motion.div
-                                className="w-20 h-20 md:w-28 md:h-28 bg-neutral-900/80 backdrop-blur-sm border border-rose-500/20 rounded-2xl flex items-center justify-center mb-2"
+                                className="w-20 h-20 md:w-28 md:h-28 bg-neutral-900/80 backdrop-blur-sm border border-blue-500/20 rounded-2xl flex items-center justify-center mb-2"
                                 whileHover={{
                                     scale: 1.05,
-                                    borderColor: "rgba(244, 63, 94, 0.5)",
+                                    borderColor: "rgba(96, 165, 250, 0.5)",
                                 }}
                             >
                                 <span
-                                    className="text-3xl md:text-5xl text-rose-300 font-light"
+                                    className="text-3xl md:text-5xl text-blue-300 font-light"
                                     style={{
                                         fontFamily:
                                             "'Cormorant Garamond', serif",
